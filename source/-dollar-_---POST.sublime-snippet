@@ -1,6 +1,6 @@
 <snippet>
     <content><![CDATA[
-_POST['${1:variable}xx']
+_POST['${1:variable}']
 ]]></content>
     <tabTrigger>_P</tabTrigger>
     <scope>source.php variable - comment</scope>
